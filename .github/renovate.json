@@ -1,5 +1,13 @@
 {
   "extends": [
-      "github>417-72KI/renovate-config"
+    "github>417-72KI/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "matchManagers": ["dockerfile"],
+      "matchPackageNames": ["swift"],
+      "pinDigest": { "enabled": false },
+      "pinDigests": false
+    }
   ]
 }
